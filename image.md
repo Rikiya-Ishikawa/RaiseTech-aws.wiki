@@ -12,7 +12,7 @@ Welcome to the RaiseTech-AWS wiki!
 ![image](https://github.com/user-attachments/assets/5be9daf9-98f8-4fa0-b6fd-8736337ab003)
 ![image](https://github.com/user-attachments/assets/f3685999-2f53-4894-b9f9-98a600bd9d8f)
 ![image](https://github.com/user-attachments/assets/413a597a-41ef-4d0d-9eca-8fca6cceda08)
-
+![image](https://github.com/user-attachments/assets/92570e23-ea60-49e0-ba22-b9e8c5c7ee5f)
 
 
 
